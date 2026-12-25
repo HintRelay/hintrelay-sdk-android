@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HintRelay Example</string>
+    <string name="feedback">Feedback</string>
+    <string name="opened">Feedback requested for %1$s.</string>
+</resources>
