@@ -24,5 +24,7 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v5
-      - run: sdkmanager "platforms;android-37.1"
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools platforms;android-37.1"
       - run: ./gradlew :hintrelay:testDebugUnitTest :hintrelay:lintDebug :hintrelay:assembleDebug :example:assembleDebug :example:lintDebug
